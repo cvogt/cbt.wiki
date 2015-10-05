@@ -1,0 +1,1 @@
+Add stuff to system classloader if ever needed (probably not a good idea): https://github.com/martylamb/nailgun/blob/master/nailgun-server/src/main/java/com/martiansoftware/nailgun/builtins/NGClasspath.java
