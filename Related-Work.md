@@ -1,0 +1,1 @@
+Potential alternative to BarbaryWatchService, if needed: https://github.com/takari/directory-watcher
