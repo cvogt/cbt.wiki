@@ -1,6 +1,7 @@
 Gitter chat:  https://gitter.im/cvogt/cbt
 
 #### Talks about CBT (some info/apis slightly out-dated by now)
+* Scala World September 2016 - coming up
 * Scala Days NYC May 2016 [video](https://www.youtube.com/watch?v=5COKEp7ItZk) | [better screen recording - silent](https://www.youtube.com/watch?v=Y62t4rQO8MM) | [slides](https://docs.google.com/presentation/d/1dZ7f6cETFecfjiqQvVsYtXdUQxZzan8gS_XJZoWbF7M/edit?usp=sharing)
 * Scalapeno April 2016 [video](https://www.youtube.com/watch?v=dL362BM8x_s) | [slides](https://docs.google.com/presentation/d/1JY9_JnGO0I41X55RChlwVO-7PIqHQ3QCVCBn4CD5zZA/)
 * NEScala March 2016 [video](https://www.youtube.com/watch?v=5HfKw3hgdOM) | [slides](https://docs.google.com/presentation/d/1ikm74EjZ7Gw6sxX7P5sy76WfNw5RsxHiKoR62qgpXaM/)
