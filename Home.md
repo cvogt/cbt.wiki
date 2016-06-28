@@ -1,5 +1,10 @@
 Gitter chat:  https://gitter.im/cvogt/cbt
 
+#### Want to contribute? Look at these:
+* [Milestone 1.1](https://github.com/cvogt/cbt/issues?q=is%3Aopen+label%3A%22help+wanted%22+milestone%3A1.1)
+* [Milestone 1.2](https://github.com/cvogt/cbt/issues?q=is%3Aopen+label%3A%22help+wanted%22+milestone%3A1.2)
+* [Backlog](https://github.com/cvogt/cbt/issues?q=is%3Aopen+label%3A%22help+wanted%22+milestone%3Abacklog)
+
 #### Talks about CBT
 (Be aware that CBT is currently moving fast - some info and apis in the talks may be outdated.)
 * Scala World September 2016 - coming up
@@ -18,11 +23,6 @@ Gitter chat:  https://gitter.im/cvogt/cbt
 * https://github.com/xdotai/lens
 * https://github.com/xdotai/diff
 * https://github.com/xdotai/free-software-build
-
-#### Want to contribute? Look at these:
-* [Milestone 1.1](https://github.com/cvogt/cbt/issues?q=is%3Aopen+label%3A%22help+wanted%22+milestone%3A1.1)
-* [Milestone 1.2](https://github.com/cvogt/cbt/issues?q=is%3Aopen+label%3A%22help+wanted%22+milestone%3A1.2)
-* [Backlog](https://github.com/cvogt/cbt/issues?q=is%3Aopen+label%3A%22help+wanted%22+milestone%3Abacklog)
 
 #### Other stuff
 [[classloader notes]]
