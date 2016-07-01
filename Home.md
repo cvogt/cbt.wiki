@@ -1,6 +1,7 @@
 Gitter chat:  https://gitter.im/cvogt/cbt
 
 #### Want to contribute? Look at these:
+* [Milestone 1.0](https://github.com/cvogt/cbt/issues?q=is%3Aopen+label%3A%22help+wanted%22+milestone%3A1.0)
 * [Milestone 1.1](https://github.com/cvogt/cbt/issues?q=is%3Aopen+label%3A%22help+wanted%22+milestone%3A1.1)
 * [Milestone 1.2](https://github.com/cvogt/cbt/issues?q=is%3Aopen+label%3A%22help+wanted%22+milestone%3A1.2)
 * [Backlog](https://github.com/cvogt/cbt/issues?q=is%3Aopen+label%3A%22help+wanted%22+milestone%3Abacklog)
