@@ -25,5 +25,10 @@ Gitter chat:  https://gitter.im/cvogt/cbt
 * https://github.com/xdotai/diff
 * https://github.com/xdotai/free-software-build
 
+#### Tipps and Tricks
+If you want to add CBT's maven cache to SBT's resolvers, this does the job.
+
+`resolvers += "CBT Maven Cache" at "file://"+Path.userHome.absolutePath+"/<path-to-cbt>/cbt/cache/maven"`
+
 #### Other stuff
 [[classloader notes]]
