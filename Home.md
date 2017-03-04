@@ -32,3 +32,6 @@ If you want to add CBT's maven cache to SBT's resolvers, this does the job.
 
 #### Other stuff
 [[classloader notes]]
+
+##### Libraries that may come in handy at some point
+* https://github.com/HouzuoGuo/schale
